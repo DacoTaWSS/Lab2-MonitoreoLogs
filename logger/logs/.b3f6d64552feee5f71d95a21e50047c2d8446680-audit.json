@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 1
+    },
+    "auditLog": "C:\\Users\\JENN\\Desktop\\ESPE\\7MO\\A. Distribuida\\Segundo Parcial\\Lab2\\logger\\logs\\.b3f6d64552feee5f71d95a21e50047c2d8446680-audit.json",
+    "files": [
+        {
+            "date": 1781304685523,
+            "name": "C:\\Users\\JENN\\Desktop\\ESPE\\7MO\\A. Distribuida\\Segundo Parcial\\Lab2\\logger\\logs\\application-2026-06-12.log",
+            "hash": "db596e762b6b1cb9804742f6ecae91695581cfb3ff58ba2a78ce8c830a9e4ce5"
+        }
+    ],
+    "hashType": "sha256"
+}

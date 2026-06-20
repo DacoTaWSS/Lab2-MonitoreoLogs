@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\JENN\\Desktop\\ESPE\\7MO\\A. Distribuida\\Segundo Parcial\\Lab2\\logs\\.9b76929569cf8f1c3da135b2f3a6bf91370df9ad-audit.json",
+    "files": [
+        {
+            "date": 1781305129657,
+            "name": "C:\\Users\\JENN\\Desktop\\ESPE\\7MO\\A. Distribuida\\Segundo Parcial\\Lab2\\logs\\application-2026-06-12.log",
+            "hash": "ed9be94fd05a4d1d83b6584e0c72fd98fc1466ca162cf09aa8cd4023e44489be"
+        },
+        {
+            "date": 1781563361042,
+            "name": "C:\\Users\\JENN\\Desktop\\ESPE\\7MO\\A. Distribuida\\Segundo Parcial\\Lab2\\logs\\application-2026-06-15.log",
+            "hash": "323fb92d8429b61ec2e4d8f25ab42794629304ac031f7ebbe0a7a4df8caad039"
+        },
+        {
+            "date": 1781960323948,
+            "name": "C:\\Users\\JENN\\Desktop\\ESPE\\7MO\\A. Distribuida\\Segundo Parcial\\Lab2\\logs\\application-2026-06-20.log",
+            "hash": "92fe20010422987f98f6fe91c79e1f274fccb9ce2de1b245e566ca3bdd5d2f39"
+        }
+    ],
+    "hashType": "sha256"
+}

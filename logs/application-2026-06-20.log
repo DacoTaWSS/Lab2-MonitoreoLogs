@@ -1,0 +1,27 @@
+2026-06-20T12:58:44.005Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-06-20T12:59:09.957Z [INFO]: ruta raiz accedida
+2026-06-20T12:59:09.967Z [HTTP]: GET / 200 29 - 5.005 ms
+2026-06-20T12:59:14.164Z [INFO]: ruta raiz accedida
+2026-06-20T12:59:14.168Z [HTTP]: GET / 304 - - 3.077 ms
+2026-06-20T12:59:25.569Z [INFO]: Consulta de lista usuarios
+2026-06-20T12:59:25.573Z [HTTP]: GET /users 200 51 - 4.640 ms
+2026-06-20T12:59:37.415Z [WARN]: 404 - Ruta no encontrada: /ruta-que-no-existe
+2026-06-20T12:59:37.420Z [HTTP]: GET /ruta-que-no-existe 404 18 - 4.864 ms
+2026-06-20T13:05:21.048Z [INFO]: ruta raiz accedida
+2026-06-20T13:05:21.057Z [HTTP]: GET / 304 - - 5.686 ms
+2026-06-20T13:05:26.978Z [WARN]: 404 - Ruta no encontrada: /1
+2026-06-20T13:05:26.980Z [HTTP]: GET /1 404 18 - 1.225 ms
+2026-06-20T13:05:34.809Z [DEBUG]: Consulta de usuario ID: 1
+2026-06-20T13:05:34.812Z [HTTP]: GET /users/1 304 - - 3.039 ms
+2026-06-20T13:06:00.173Z [DEBUG]: Consulta de usuario ID: 2
+2026-06-20T13:06:00.175Z [HTTP]: GET /users/2 304 - - 1.853 ms
+2026-06-20T13:08:38.868Z [DEBUG]: Consulta de usuario ID: 999
+2026-06-20T13:08:38.871Z [HTTP]: GET /users/999 304 - - 1.059 ms
+2026-06-20T13:09:44.165Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-06-20T13:09:49.734Z [DEBUG]: Consulta de usuario ID: 999
+2026-06-20T13:09:49.736Z [ERROR]: Usuario prohibido
+2026-06-20T13:09:49.741Z [ERROR]: Error no controlado: Usuario prohibido
+2026-06-20T13:09:49.748Z [HTTP]: GET /users/999 500 26 - 12.782 ms
+2026-06-20T13:16:07.320Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-06-20T13:16:19.261Z [HTTP]: GET /logs/resumen 200 39 - 6.956 ms
+2026-06-20T13:22:51.007Z [HTTP]: GET /logs/resumen 200 39 - 3.859 ms

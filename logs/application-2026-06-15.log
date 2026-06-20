@@ -1,0 +1,28 @@
+2026-06-15T22:43:25.881Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-06-15T22:43:29.265Z [INFO]: ruta raiz accedida
+2026-06-15T22:43:29.270Z [HTTP]: GET / 200 29 - 3.267 ms
+2026-06-15T22:44:15.953Z [DEBUG]: Consulta de usuario ID: hola
+2026-06-15T22:44:15.954Z [WARN]: ID no valida: hola
+2026-06-15T22:44:15.955Z [HTTP]: GET /hola 400 12 - 2.258 ms
+2026-06-15T22:44:25.142Z [DEBUG]: Consulta de usuario ID: users
+2026-06-15T22:44:25.142Z [WARN]: ID no valida: users
+2026-06-15T22:44:25.144Z [HTTP]: GET /users/ 400 12 - 1.953 ms
+2026-06-15T22:44:33.713Z [DEBUG]: Consulta de usuario ID: users
+2026-06-15T22:44:33.713Z [WARN]: ID no valida: users
+2026-06-15T22:44:33.715Z [HTTP]: GET /users 400 12 - 1.377 ms
+2026-06-15T22:45:18.600Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-06-15T22:45:22.903Z [INFO]: Consulta de lista usuarios
+2026-06-15T22:45:22.909Z [HTTP]: GET /users/ 200 51 - 5.397 ms
+2026-06-15T22:45:38.896Z [DEBUG]: Consulta de usuario ID: 2
+2026-06-15T22:45:38.898Z [HTTP]: GET /users/2 200 34 - 2.988 ms
+2026-06-15T22:45:44.146Z [DEBUG]: Consulta de usuario ID: 999
+2026-06-15T22:45:44.147Z [HTTP]: GET /users/999 200 36 - 1.291 ms
+2026-06-15T22:45:49.196Z [DEBUG]: Consulta de usuario ID: 1
+2026-06-15T22:45:49.199Z [HTTP]: GET /users/1 200 34 - 1.665 ms
+2026-06-15T22:45:53.816Z [DEBUG]: Consulta de usuario ID: 50
+2026-06-15T22:45:53.820Z [HTTP]: GET /users/50 200 35 - 1.446 ms
+2026-06-15T22:46:16.110Z [DEBUG]: Consulta de usuario ID: hola
+2026-06-15T22:46:16.111Z [WARN]: ID no valida: hola
+2026-06-15T22:46:16.114Z [HTTP]: GET /users/hola 400 12 - 1.899 ms
+2026-06-15T22:47:10.955Z [WARN]: 404 - Ruta no encontrada: /users1/
+2026-06-15T22:47:10.958Z [HTTP]: GET /users1/ 404 18 - 2.275 ms
